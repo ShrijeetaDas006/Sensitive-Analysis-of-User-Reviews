@@ -72,16 +72,14 @@ def analyze():
         neg_prob = prob_dict.get(0, 0)
 
         # Determine sentiment
-        if 35 <= pos_prob <= 65:
-            sentiment = 'neutral'
-        elif pos_prob > 65:
-            sentiment = 'positive'
-        else:
-            if neg_prob < 80:
-               sentiment = 'neutral'
-            else:
-               sentiment = 'negative'
 
+        # Determine sentiment
+        if 38 <= pos_prob <= 62:
+           sentiment = 'neutral'
+        elif pos_prob > 62:
+           sentiment = 'positive'
+        else:
+           sentiment = 'negative'        
         confidence = round(max(pos_prob, neg_prob), 1)
         info = SENTIMENT_INFO[sentiment]
 
