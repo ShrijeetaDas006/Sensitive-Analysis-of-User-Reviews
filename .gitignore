@@ -1,0 +1,5 @@
+*.csv
+*.pkl
+.env
+.env.txt
+__pycache__/
